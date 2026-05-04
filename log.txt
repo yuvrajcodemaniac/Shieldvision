@@ -231,3 +231,7 @@ Sun May  3 16:03:58 2026 - SUSPICIOUS: Repeated entry detected
 Sun May  3 16:04:03 2026 - SUSPICIOUS: Repeated entry detected
 Sun May  3 16:04:35 2026 - Person detected
 Sun May  3 16:04:40 2026 - SUSPICIOUS: Repeated entry detected
+Mon May  4 15:30:51 2026 - Person detected
+Mon May  4 15:30:56 2026 - SUSPICIOUS: Repeated entry detected
+Mon May  4 15:31:16 2026 - Person detected
+Mon May  4 15:31:21 2026 - SUSPICIOUS: Repeated entry detected
